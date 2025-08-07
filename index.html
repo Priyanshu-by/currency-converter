@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    
+    <!-- 🔘 Dark Mode Toggle -->
+    <div class="toggle-container">
+      <label class="switch">
+        <input type="checkbox" id="darkModeToggle">
+        <span class="slider round"></span>
+      </label>
+      <span id="themeLabel">☀️ Light Mode</span>
+    </div>
+
+    <!-- 💱 Live Prices -->
+    <div class="live-prices">
+      <p id="usdToInr">Loading USD to INR...</p>
+      <p id="inrToUsd">Loading INR to USD...</p>
+    </div>
+
+    <h1>💱 Currency Converter</h1>
+
+    <div class="converter">
+      <input type="number" id="amount" placeholder="Enter amount" />
+
+      <div class="dropdowns">
+        <select id="fromCurrency"></select>
+        <span>➡️</span>
+        <select id="toCurrency"></select>
+      </div>
+
+      <button onclick="convertCurrency()">Convert</button>
+
+      <div id="result"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
